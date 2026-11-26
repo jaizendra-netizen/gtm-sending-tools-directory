@@ -1,0 +1,307 @@
+{
+ "snapshot": "2026-11-26",
+ "source": "https://gtm-tool-finder-api.jaizendra.workers.dev",
+ "category_page": "https://www.onegtmlab.dev/tool-directory/sending",
+ "tools": [
+  {
+   "id": "emailbison",
+   "name": "EmailBison",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/emailbison",
+   "description": "EmailBison API: High-volume cold-email platform on isolated infrastructure with dedicated IPs. One flat plan ($599/mo for 500k sends) with unlimited"
+  },
+  {
+   "id": "instantly-ai",
+   "name": "Instantly",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/instantly-ai",
+   "description": "Instantly API: Cold-email sending platform with unlimited mailboxes and warmup, a scoped-key REST API v2 (255 operations in the spec), a hosted MCP"
+  },
+  {
+   "id": "lemlist",
+   "name": "lemlist",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/lemlist",
+   "description": "lemlist API: Multichannel outreach platform (email, LinkedIn, calls, SMS, WhatsApp) with a 650M+ lead database, credit-based waterfall enrichment, intent"
+  },
+  {
+   "id": "outflo",
+   "name": "OutFlo AI",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/outflo",
+   "description": "OutFlo AI API: Cloud LinkedIn outreach for many sender accounts: priced per connected LinkedIn account (Growth) or in 25/50/100-account bundles"
+  },
+  {
+   "id": "outreach",
+   "name": "Outreach",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/outreach",
+   "description": "Outreach API: Enterprise sales engagement and revenue platform (sequences, dialer, conversation intelligence, forecasting) with a JSON:API REST API (~254"
+  },
+  {
+   "id": "plusvibe",
+   "name": "PlusVibe",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/plusvibe",
+   "description": "PlusVibe API: Cold email sending platform (formerly pipl.ai) with warmup, inbox rotation, built-in enrichment credits and a unified inbox, priced per"
+  },
+  {
+   "id": "quickmail",
+   "name": "QuickMail",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/quickmail",
+   "description": "QuickMail API: Cold email + LinkedIn sequencer with unlimited senders and users, Deliverability AI, a GraphQL API v2 (Growth plan and up), webhooks"
+  },
+  {
+   "id": "reply-io",
+   "name": "Reply.io",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/reply-io",
+   "description": "Reply.io API: Multichannel sales-engagement platform (email, LinkedIn, calls, SMS, WhatsApp) with an AI SDR ('Jason'), a scoped v3 REST API, an official"
+  },
+  {
+   "id": "saleshandy",
+   "name": "Saleshandy",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/saleshandy",
+   "description": "Saleshandy API: Cold-email sequencer bundled with the Lead Finder B2B database (852M+ contacts, 9-provider waterfall), with unlimited mailboxes, a REST"
+  },
+  {
+   "id": "salesloft",
+   "name": "Salesloft",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/salesloft",
+   "description": "Salesloft API: Enterprise sales engagement platform (cadences, dialer, conversations, deals) with a REST API v2 (~215 endpoints), customer API keys or"
+  },
+  {
+   "id": "smartlead",
+   "name": "Smartlead",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/smartlead",
+   "description": "Smartlead API: Cold-email sending platform priced on send volume and stored contacts (not seats), with unlimited mailboxes, warmup, master inbox"
+  },
+  {
+   "id": "woodpecker",
+   "name": "Woodpecker",
+   "category": "sending",
+   "url": "https://www.onegtmlab.dev/tool-directory/sending/woodpecker",
+   "description": "Woodpecker API: Cold email plus LinkedIn outreach platform priced on emails sent per month, with an API/webhooks/MCP/CLI bundle sold as a flat $20/mo"
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "aimfox-vs-outflo",
+   "name": "Aimfox vs OutFlo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/aimfox-vs-outflo",
+   "description": "Aimfox vs OutFlo for LinkedIn outreach: seat vs account pricing, agency bundles, API limits, webhooks and MCP servers. Verified 25 Oct 2026.",
+   "tools": [
+    "outflo"
+   ]
+  },
+  {
+   "id": "apollo-vs-smartlead",
+   "name": "Apollo vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/apollo-vs-smartlead",
+   "description": "Apollo vs Smartlead: a per-seat database with a sequencer, or volume-priced cold email. Plans, sending limits, API, webhooks and MCP, verified 25 Oct 2026.",
+   "tools": [
+    "smartlead"
+   ]
+  },
+  {
+   "id": "dripify-vs-outflo",
+   "name": "Dripify vs OutFlo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/dripify-vs-outflo",
+   "description": "Dripify vs OutFlo for LinkedIn outreach: per-user vs per-account pricing, API and MCP by plan, rate limits, webhooks and safety. Verified 25 Oct 2026.",
+   "tools": [
+    "outflo"
+   ]
+  },
+  {
+   "id": "emailbison-vs-instantly",
+   "name": "EmailBison vs Instantly",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/emailbison-vs-instantly",
+   "description": "EmailBison vs Instantly: one US$599 plan with dedicated IPs vs plans from US$47, plus API access, webhooks, MCP and limits. Verified 25 Oct 2026.",
+   "tools": [
+    "emailbison"
+   ]
+  },
+  {
+   "id": "emailbison-vs-plusvibe",
+   "name": "EmailBison vs PlusVibe",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/emailbison-vs-plusvibe",
+   "description": "EmailBison vs PlusVibe: one US$599 plan with dedicated IPs vs plans from US$37, plus API access, webhooks, MCP and limits. Verified 25 Oct 2026.",
+   "tools": [
+    "emailbison",
+    "plusvibe"
+   ]
+  },
+  {
+   "id": "emailbison-vs-smartlead",
+   "name": "EmailBison vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/emailbison-vs-smartlead",
+   "description": "EmailBison vs Smartlead: one $599 plan with dedicated IPs vs plans from $39, plus API access, webhooks, MCP, trials and limits. Verified 25 Oct 2026.",
+   "tools": [
+    "emailbison",
+    "smartlead"
+   ]
+  },
+  {
+   "id": "expandi-vs-outflo",
+   "name": "Expandi vs OutFlo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/expandi-vs-outflo",
+   "description": "Expandi vs OutFlo for LinkedIn outreach: per-seat vs per-account pricing, API access, webhooks, MCP servers and safety. Verified 25 Oct 2026.",
+   "tools": [
+    "outflo"
+   ]
+  },
+  {
+   "id": "findymail-vs-smartlead",
+   "name": "Findymail vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/findymail-vs-smartlead",
+   "description": "Findymail vs Smartlead: one finds and verifies work emails, one sends cold email. Pricing, API, webhooks, MCP and how they fit. Verified 25 Oct 2026.",
+   "tools": [
+    "smartlead"
+   ]
+  },
+  {
+   "id": "heyreach-vs-outflo",
+   "name": "HeyReach vs OutFlo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/heyreach-vs-outflo",
+   "description": "HeyReach vs OutFlo: per-sender pricing, agency bundles, API rate limits, webhooks, MCP servers and migration. Verified 25 Oct 2026.",
+   "tools": [
+    "outflo"
+   ]
+  },
+  {
+   "id": "instantly-vs-lemlist",
+   "name": "Instantly vs lemlist",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-lemlist",
+   "description": "Instantly vs lemlist: email-volume plans vs per-user multichannel plans, API access, rate limits, webhooks, MCP servers, lead databases and credits.",
+   "tools": [
+    "lemlist"
+   ]
+  },
+  {
+   "id": "instantly-vs-outreach",
+   "name": "Instantly vs Outreach",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-outreach",
+   "description": "Instantly vs Outreach: public plans from $47/mo vs quote-only seats, API keys vs OAuth apps, rate limits, webhooks and MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "outreach"
+   ]
+  },
+  {
+   "id": "instantly-vs-plusvibe",
+   "name": "Instantly vs PlusVibe",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-plusvibe",
+   "description": "Instantly vs PlusVibe: API from US$47 vs US$77, send volume per plan, warmup, webhooks, MCP servers and limits. Verified 25 Oct 2026.",
+   "tools": [
+    "plusvibe"
+   ]
+  },
+  {
+   "id": "instantly-vs-quickmail",
+   "name": "Instantly vs QuickMail",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-quickmail",
+   "description": "Instantly vs QuickMail for cold email: which plan unlocks the API and webhooks, rate limits, trials, sending volume, LinkedIn steps and MCP.",
+   "tools": [
+    "quickmail"
+   ]
+  },
+  {
+   "id": "instantly-vs-saleshandy",
+   "name": "Instantly vs Saleshandy",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-saleshandy",
+   "description": "Instantly vs Saleshandy for cold email: plan prices, API access, webhooks by plan, rate limits, MCP servers, lead databases and trials. Verified Oct 2026.",
+   "tools": [
+    "saleshandy"
+   ]
+  },
+  {
+   "id": "instantly-vs-smartlead",
+   "name": "Instantly vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-smartlead",
+   "description": "Instantly vs Smartlead, tested in both apps on 25 Oct 2026: API from $47 vs $94, webhooks, MCP, trial limits, tracking defaults and setup steps.",
+   "tools": [
+    "smartlead"
+   ]
+  },
+  {
+   "id": "instantly-vs-woodpecker",
+   "name": "Instantly vs Woodpecker",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/instantly-vs-woodpecker",
+   "description": "Instantly vs Woodpecker for cold email: API cost by plan, webhooks, trials, rate limits, MCP, LinkedIn steps and agency setup. Verified 25 Oct 2026.",
+   "tools": [
+    "woodpecker"
+   ]
+  },
+  {
+   "id": "lemlist-vs-smartlead",
+   "name": "lemlist vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/lemlist-vs-smartlead",
+   "description": "lemlist vs Smartlead: multichannel seats vs send-volume plans, which plan unlocks the API and webhooks, rate limits, lead databases and MCP.",
+   "tools": [
+    "lemlist",
+    "smartlead"
+   ]
+  },
+  {
+   "id": "outreach-vs-salesloft",
+   "name": "Outreach vs Salesloft",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/outreach-vs-salesloft",
+   "description": "Outreach vs Salesloft for developers: API auth, per-user vs per-team rate limits, bulk imports, webhook retries, MCP servers and how each is sold.",
+   "tools": [
+    "outreach",
+    "salesloft"
+   ]
+  },
+  {
+   "id": "plusvibe-vs-smartlead",
+   "name": "PlusVibe vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/plusvibe-vs-smartlead",
+   "description": "PlusVibe vs Smartlead: plans from US$37 vs US$39, API from US$77 vs US$94, sends per plan, warmup, webhooks and MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "plusvibe",
+    "smartlead"
+   ]
+  },
+  {
+   "id": "quickmail-vs-smartlead",
+   "name": "QuickMail vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/quickmail-vs-smartlead",
+   "description": "QuickMail vs Smartlead for cold email: plan prices, send limits, trials, which plan unlocks the API and webhooks, rate limits, client workspaces and MCP.",
+   "tools": [
+    "quickmail",
+    "smartlead"
+   ]
+  },
+  {
+   "id": "reply-vs-salesloft",
+   "name": "Reply.io vs Salesloft",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/reply-vs-salesloft",
+   "description": "Reply.io vs Salesloft: public per-user prices and a 14-day trial vs sales-quoted packages. Rate limits, webhooks, bulk jobs, MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "salesloft"
+   ]
+  },
+  {
+   "id": "reply-vs-woodpecker",
+   "name": "Reply.io vs Woodpecker",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/reply-vs-woodpecker",
+   "description": "Reply.io vs Woodpecker: per-user vs emails-sent pricing, API by plan, rate limits, webhooks, MCP, LinkedIn steps and agency features. Verified 25 Oct 2026.",
+   "tools": [
+    "woodpecker"
+   ]
+  },
+  {
+   "id": "saleshandy-vs-smartlead",
+   "name": "Saleshandy vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/saleshandy-vs-smartlead",
+   "description": "Saleshandy vs Smartlead for cold email: plan prices, which plan has the API and webhooks, rate limits, MCP, lead databases and agency features. Oct 2026.",
+   "tools": [
+    "saleshandy",
+    "smartlead"
+   ]
+  }
+ ]
+}

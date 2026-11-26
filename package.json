@@ -1,0 +1,10 @@
+{
+  "name": "gtm-sending-tools-directory",
+  "version": "0.1.0",
+  "description": "Offline index of the 12 cold-email and outreach sending tools reviewed in the OneGTMLab tool directory, with their comparison pages",
+  "license": "MIT",
+  "bin": { "gtm-sending-tools": "src/cli.js" },
+  "scripts": { "test": "node --test test/" },
+  "homepage": "https://www.onegtmlab.dev/tool-directory/sending",
+  "engines": { "node": ">=18" }
+}
