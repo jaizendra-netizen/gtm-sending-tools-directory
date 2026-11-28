@@ -1,0 +1,10 @@
+{
+  "name": "gtm-sending-tools-directory",
+  "description": "Offline index and exporter of the 12 cold-email and outreach sending tools reviewed in the OneGTMLab tool directory, with their comparison pages (Node.js).",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

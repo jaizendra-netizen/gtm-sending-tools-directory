@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gtm-sending-tools-directory | OneGTMLab</title>
+<meta name="description" content="Offline index and exporter of the 12 cold-email and outreach sending tools reviewed in the OneGTMLab tool directory, with their comparison pages (Node.js).">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f23}pre{background:#f6f8fa;padding:1rem;overflow:auto}code{background:#f6f8fa;padding:.1em .3em}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:.3rem .6rem}</style>
+</head><body>
+<main>
+<h1 dir="auto">gtm-sending-tools-directory</h1>
+<p dir="auto">Offline index of the <strong>12 cold-email and outreach sending tools</strong> reviewed in the OneGTMLab tool directory<br>
+(Smartlead, Instantly, lemlist, Outreach, Salesloft and others), with the <strong>23 comparison pages</strong> that involve them.<br>
+The category overview is at <a href="https://www.onegtmlab.dev/tool-directory/sending">onegtmlab.dev/tool-directory/sending</a>.<br>
+Node.js 18+, no dependencies.</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">node src/cli.js list
+node src/cli.js compare smartlead      <span class="pl-c"><span class="pl-c">#</span> every comparison page that involves Smartlead</span>
+node src/cli.js pairs                  <span class="pl-c"><span class="pl-c">#</span> sending tool vs sending tool pages only</span>
+node src/cli.js <span class="pl-k">export</span> csv             <span class="pl-c"><span class="pl-c">#</span> or md, json</span>
+node src/cli.js refresh                <span class="pl-c"><span class="pl-c">#</span> re-pull data/ from the free GTM Tool Finder API</span></pre></div>
+<p dir="auto">Data is a snapshot (27 Nov 2026) of the free, key-less <a href="https://gtm-tool-finder-api.jaizendra.workers.dev">GTM Tool Finder API</a>;<br>
+<code class="notranslate">data/directory.json</code> and <code class="notranslate">data/tools.csv</code> hold ids, names and URLs. The review and comparison pages carry the detail.</p>
+<h2 dir="auto">The 12 tools</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Tool</th>
+<th>Page</th>
+<th>Comparison pages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EmailBison</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/emailbison">API review</a></td>
+<td>3</td>
+</tr>
+<tr>
+<td>Instantly</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/instantly-ai">API review</a></td>
+<td>0</td>
+</tr>
+<tr>
+<td>lemlist</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/lemlist">API review</a></td>
+<td>2</td>
+</tr>
+<tr>
+<td>OutFlo AI</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/outflo">API review</a></td>
+<td>4</td>
+</tr>
+<tr>
+<td>Outreach</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/outreach">API review</a></td>
+<td>2</td>
+</tr>
+<tr>
+<td>PlusVibe</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/plusvibe">API review</a></td>
+<td>3</td>
+</tr>
+<tr>
+<td>QuickMail</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/quickmail">API review</a></td>
+<td>2</td>
+</tr>
+<tr>
+<td>Reply.io</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/reply-io">API review</a></td>
+<td>0</td>
+</tr>
+<tr>
+<td>Saleshandy</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/saleshandy">API review</a></td>
+<td>2</td>
+</tr>
+<tr>
+<td>Salesloft</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/salesloft">API review</a></td>
+<td>2</td>
+</tr>
+<tr>
+<td>Smartlead</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/smartlead">API review</a></td>
+<td>8</td>
+</tr>
+<tr>
+<td>Woodpecker</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/sending/woodpecker">API review</a></td>
+<td>2</td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">Test</h2>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">npm <span class="pl-c1">test</span>      <span class="pl-c"><span class="pl-c">#</span> node --test, 6 tests</span></pre></div>
+<h2 dir="auto">Licence</h2>
+<p dir="auto">MIT. Made by <a href="https://www.onegtmlab.dev">OneGTMLab</a>, GTM engineering for B2B teams.</p>
+</main>
+<footer><p>Source: <a href="https://github.com/jaizendra-netizen/gtm-sending-tools-directory">github.com/jaizendra-netizen/gtm-sending-tools-directory</a>. Maintained by <a href="https://www.onegtmlab.dev">OneGTMLab</a>.</p></footer>
+</body></html>
